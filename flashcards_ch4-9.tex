@@ -1,0 +1,317 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.5in]{geometry}
+\usepackage{tcolorbox}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{multicol}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+\tcbuselibrary{skins,breakable}
+
+% Color palette (one per chapter)
+\definecolor{ch4color}{RGB}{170, 92, 20}    % burnt orange
+\definecolor{ch5color}{RGB}{120, 60, 150}   % purple
+\definecolor{ch6color}{RGB}{30, 110, 130}   % teal
+\definecolor{ch7color}{RGB}{60,  60, 60}    % charcoal
+\definecolor{ch8color}{RGB}{200, 100, 80}   % coral
+\definecolor{ch9color}{RGB}{80, 130, 40}    % olive green
+\definecolor{cardback}{RGB}{248,248,250}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{MAT-130 CCM --- Statistics}}
+\fancyhead[R]{\small\textit{Ch. 4--9 Flashcards}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\flashcard}[3]{%
+\begin{tcolorbox}[
+  enhanced,
+  colback=cardback,
+  colframe=#1,
+  boxrule=1.2pt,
+  arc=4pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt,
+  fonttitle=\bfseries\large,
+  title={#2},
+  coltitle=white,
+  colbacktitle=#1,
+  breakable
+]
+#3
+\end{tcolorbox}
+}
+
+\newcommand{\chapterdivider}[2]{%
+\begin{center}
+\begin{tcolorbox}[
+  enhanced,
+  colback=#1,
+  colframe=#1,
+  arc=6pt,
+  width=0.9\linewidth,
+  halign=center,
+  boxrule=0pt,
+  top=10pt,bottom=10pt
+]
+{\Large\bfseries\color{white} #2}
+\end{tcolorbox}
+\end{center}
+\vspace{0.4em}
+}
+
+\begin{document}
+
+\begin{center}
+{\Huge\bfseries Statistics Flashcards}\\[4pt]
+{\large Sullivan --- \textit{Statistics: Informed Decisions Using Data}}\\[2pt]
+{\normalsize Chapters 4--9 Guided Notes}
+\end{center}
+\vspace{0.4em}
+
+\begin{tcolorbox}[colback=cardback,colframe=black!40,arc=3pt]
+\textbf{How to use:} Cover the definition below each colored term and try to recall it. Color legend:
+\textcolor{ch4color}{\textbf{Ch.\,4}},
+\textcolor{ch5color}{\textbf{Ch.\,5}},
+\textcolor{ch6color}{\textbf{Ch.\,6}},
+\textcolor{ch7color}{\textbf{Ch.\,7}},
+\textcolor{ch8color}{\textbf{Ch.\,8}},
+\textcolor{ch9color}{\textbf{Ch.\,9}}.
+\end{tcolorbox}
+
+%========================================================
+\chapterdivider{ch4color}{Chapter 4 --- Describing the Relation Between Two Variables}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch4color}{Scatterplot}{Graph of \textbf{paired numerical data} with one independent variable ($x$) and one dependent variable ($y$).}
+
+\flashcard{ch4color}{Correlated Variables}{Two variables are correlated if their data points form a \textbf{pattern}. A \textbf{linear correlation} means the trend is a straight line.}
+
+\flashcard{ch4color}{Positive Correlation}{As $x$ \textbf{increases}, $y$ increases. Slope of trend line is \textbf{positive}.}
+
+\flashcard{ch4color}{Negative Correlation}{As $x$ \textbf{increases}, $y$ decreases. Slope of trend line is \textbf{negative}.}
+
+\flashcard{ch4color}{No Correlation}{Data points do \textbf{not} form a pattern; no clear trend line.}
+
+\flashcard{ch4color}{Nonlinear Correlation}{Data points form a pattern that is \textbf{not} a straight line (e.g., curved).}
+
+\flashcard{ch4color}{``Correlation $\ne$ Causation''}{Two variables can look related without one \textbf{causing} the other. A correlation does not by itself prove cause and effect.}
+
+\flashcard{ch4color}{Correlation Coefficient ($r$)}{Measures the \textbf{strength} and \textbf{direction} of a \textbf{linear} correlation between two variables. Ranges $-1 \le r \le 1$.}
+
+\flashcard{ch4color}{Direction of $r$}{The \textbf{sign} of $r$ matches the direction: $r>0$ positive, $r<0$ negative, $r=0$ no linear correlation.}
+
+\flashcard{ch4color}{Strength of $r$}{Correlation is \textbf{strong} when $r$ is close to $\pm 1$ and \textbf{weak} when $r$ is close to $0$.}
+
+\flashcard{ch4color}{Common Trap}{The \textbf{slope} of the best-fit line does NOT determine the \textbf{value} of $r$. Steepness $\ne$ strength.}
+
+\end{multicols}
+
+\clearpage
+
+%========================================================
+\chapterdivider{ch5color}{Chapter 5 --- Probability}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch5color}{Probability, $P(\text{event})$}{A number between 0 and 1 that measures how \textbf{likely} an event is to happen.}
+
+\flashcard{ch5color}{Sample Space ($S$)}{The set of all \textbf{possible outcomes} of an experiment (e.g., flipping a coin: $S=\{H,T\}$).}
+
+\flashcard{ch5color}{Theoretical Probability}{Based on what \textbf{could} happen; calculated \textbf{before} events occur: $\dfrac{\text{favorable outcomes}}{\text{total outcomes}}$.}
+
+\flashcard{ch5color}{Empirical (Experimental) Probability}{Based on what \textbf{did} happen; calculated \textbf{after} events occur: $\dfrac{\text{observed successes}}{\text{trials}}$.}
+
+\flashcard{ch5color}{Complement of $A$ (denoted $A'$, $A^c$, or $\bar A$)}{All outcomes where event $A$ does \textbf{not} occur. $P(A)+P(A')=1$, so $P(A')=1-P(A)$.}
+
+\flashcard{ch5color}{Mutually Exclusive Events}{Events that \textbf{cannot} happen at the same time. $P(A\cap B)=0$.}
+
+\flashcard{ch5color}{Addition Rule (General)}{$P(A\cup B)=P(A)+P(B)-P(A\cap B)$. Works for any two events.}
+
+\flashcard{ch5color}{Addition Rule (Mutually Exclusive)}{If $A$ and $B$ are mutually exclusive: $P(A\cup B)=P(A)+P(B)$.}
+
+\flashcard{ch5color}{Independent Events}{Events that do \textbf{not} affect each other. The outcome of one does not change the probability of the other.}
+
+\flashcard{ch5color}{Multiplication Rule (Independent)}{$P(A\cap B)=P(A)\cdot P(B)$. Extends to any number of independent events by multiplying all probabilities.}
+
+\flashcard{ch5color}{Dependent Events}{Events where the outcome of one \textbf{does} affect the probability of the other.}
+
+\flashcard{ch5color}{Multiplication Rule (Dependent)}{$P(A\cap B)=P(A)\cdot P(B\mid A)$.}
+
+\flashcard{ch5color}{Conditional Probability}{$P(B\mid A)=\dfrac{P(A\cap B)}{P(A)}$. The probability of $B$ \textbf{given} $A$ has occurred.}
+
+\flashcard{ch5color}{Contingency Table}{A table showing frequencies across \textbf{two} categorical variables; used to compute joint, marginal, and conditional probabilities.}
+
+\flashcard{ch5color}{Bayes' Theorem}{$P(B\mid A)=\dfrac{P(A\mid B)\,P(B)}{P(A\mid B)\,P(B)+P(A\mid B')\,P(B')}$. Used when $P(A\cap B)$ or $P(A)$ isn't given directly.}
+
+\flashcard{ch5color}{Fundamental Counting Principle}{If one event has $m$ outcomes and another has $n$ outcomes, together they have $m\cdot n$ outcomes. Extends to any number of events.}
+
+\flashcard{ch5color}{Factorial ($n!$)}{$n!=n(n-1)(n-2)\cdots(2)(1)$, with $0!=1$.}
+
+\flashcard{ch5color}{Permutation}{An \textbf{arrangement} of objects where \textbf{order matters}. Each object used once.}
+
+\flashcard{ch5color}{Permutation Formula}{$_nP_r=\dfrac{n!}{(n-r)!}$. Number of ways to arrange $r$ objects from $n$.}
+
+\flashcard{ch5color}{Permutation of Non-Distinct Objects}{$\dfrac{n!}{r_1!\,r_2!\,\cdots r_k!}$, where $r_i$ is the count of each identical group.}
+
+\flashcard{ch5color}{Combination}{A \textbf{grouping} of objects where \textbf{order does NOT matter}.}
+
+\flashcard{ch5color}{Combination Formula}{$_nC_r=\dbinom{n}{r}=\dfrac{n!}{r!\,(n-r)!}$.}
+
+\flashcard{ch5color}{Permutation vs. Combination}{\textbf{Permutation:} arrangements, order matters. \textbf{Combination:} groups, order doesn't matter.}
+
+\end{multicols}
+
+\clearpage
+
+%========================================================
+\chapterdivider{ch6color}{Chapter 6 --- Discrete Probability Distributions}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch6color}{Random Variable ($X$)}{A single number determined by \textbf{chance} for each outcome of an experiment.}
+
+\flashcard{ch6color}{Discrete Random Variable (DRV)}{Values \textbf{cannot} be broken down further; countable (e.g., dice roll, \# of successes).}
+
+\flashcard{ch6color}{Continuous Random Variable (CRV)}{Values \textbf{can} be broken down further; measurable (e.g., height, time).}
+
+\flashcard{ch6color}{Probability Distribution}{Shows the probabilities of \textbf{all} possible values a random variable can take. Two rules: (1) $0\le P(x)\le 1$; (2) $\sum P(x)=1$.}
+
+\flashcard{ch6color}{Mean / Expected Value of a DRV}{$\mu_X = E(X)=\sum x\cdot P(x)$. Multiply each value by its probability, then sum.}
+
+\flashcard{ch6color}{Variance of a DRV}{$\sigma_X^2=\sum (x-\mu)^2 P(x)$, or the shortcut $\sigma_X^2=\sum x^2 P(x)-\mu^2$.}
+
+\flashcard{ch6color}{Standard Deviation of a DRV}{$\sigma_X=\sqrt{\sigma_X^2}$.}
+
+\flashcard{ch6color}{Binomial Experiment}{An experiment with: (1) a \textbf{fixed} number of trials $n$, (2) only \textbf{two} outcomes per trial (success/failure), (3) \textbf{independent} trials, (4) \textbf{constant} probability of success $p$.}
+
+\flashcard{ch6color}{Binomial Random Variable ($X$)}{$X=\#$ of \textbf{successes} in $n$ trials of a binomial experiment.}
+
+\flashcard{ch6color}{Binomial Probability Formula}{$P(X=x)=\dbinom{n}{x}p^x q^{n-x}$, where $q=1-p$.}
+
+\flashcard{ch6color}{Binomial Mean}{$\mu=np$.}
+
+\flashcard{ch6color}{Binomial Standard Deviation}{$\sigma=\sqrt{npq}=\sqrt{np(1-p)}$.}
+
+\flashcard{ch6color}{``At least / between'' Keywords}{\textbf{Add} probabilities of the individual $x$-values (e.g., $P(X\ge 3)=P(3)+P(4)+\cdots$). Or subtract the complement.}
+
+\flashcard{ch6color}{Complement Rule for Binomials}{$P(X\ge k)=1-P(X\le k-1)$. Often faster than summing many terms.}
+
+\end{multicols}
+
+\clearpage
+
+%========================================================
+\chapterdivider{ch7color}{Chapter 7 --- The Normal Probability Distribution}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch7color}{Continuous Probability Distribution}{Probabilities are given by the \textbf{area} under the probability density function (pdf). $P(X=\text{single value})=0$.}
+
+\flashcard{ch7color}{Uniform Distribution}{A continuous distribution where the density is the \textbf{same} for every value of $X$ in an interval; a flat rectangle.}
+
+\flashcard{ch7color}{Normal Distribution}{A continuous, bell-shaped, symmetric distribution defined by $\mu$ and $\sigma$. Total area under the curve $=1$.}
+
+\flashcard{ch7color}{Properties of a Normal Curve}{Bell-shaped, symmetric about $\mu$; mean $=$ median $=$ mode; asymptotic to the $x$-axis; area $=1$.}
+
+\flashcard{ch7color}{Standard Normal Distribution}{Normal distribution with $\mu=0$ and $\sigma=1$. Random variable is $Z$.}
+
+\flashcard{ch7color}{$z$-score}{$z=\dfrac{x-\mu}{\sigma}$. Number of standard deviations $x$ is from the mean.}
+
+\flashcard{ch7color}{Finding Area Left of $z$}{Use the standard normal table (or \texttt{normalcdf}). This gives $P(Z\le z)$.}
+
+\flashcard{ch7color}{Area to the Right of $z$}{$P(Z\ge z)=1-P(Z\le z)$.}
+
+\flashcard{ch7color}{Area Between Two $z$-scores}{$P(z_1\le Z\le z_2)=P(Z\le z_2)-P(Z\le z_1)$. Subtract the smaller from the larger.}
+
+\flashcard{ch7color}{Converting $x$ to Probability}{Compute $z=(x-\mu)/\sigma$, then look up the area for that $z$.}
+
+\flashcard{ch7color}{Inverse Normal ($z$ from area)}{Given a percentile or area, find $z$ using the inverse table or \texttt{invNorm}. Then $x=\mu+z\sigma$.}
+
+\flashcard{ch7color}{Normal Probability Plot}{A graph used to \textbf{assess normality}: if data are approximately normal, points fall roughly on a straight line.}
+
+\flashcard{ch7color}{Empirical Rule (68--95--99.7)}{For a normal distribution, about 68\% of data lie within $1\sigma$, 95\% within $2\sigma$, and 99.7\% within $3\sigma$ of the mean.}
+
+\end{multicols}
+
+\clearpage
+
+%========================================================
+\chapterdivider{ch8color}{Chapter 8 --- Sampling Distributions}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch8color}{Sampling Distribution}{The distribution of a \textbf{statistic} (like $\bar x$ or $\hat p$) computed from all possible samples of a given size.}
+
+\flashcard{ch8color}{Mean of $\bar x$ Distribution}{$\mu_{\bar x}=\mu$. The mean of the sample-mean distribution equals the population mean.}
+
+\flashcard{ch8color}{Standard Error of the Mean}{$\sigma_{\bar x}=\dfrac{\sigma}{\sqrt{n}}$. Spread of the sampling distribution of $\bar x$.}
+
+\flashcard{ch8color}{Central Limit Theorem (CLT)}{As sample size $n$ increases, the sampling distribution of $\bar x$ becomes approximately \textbf{normal}, regardless of the population's shape. Rule of thumb: $n \ge 30$.}
+
+\flashcard{ch8color}{When is $\bar x$ Normal?}{If the population is normal, $\bar x$ is normal for \textbf{any} $n$. If not, $\bar x$ is approximately normal when $n\ge 30$.}
+
+\flashcard{ch8color}{$z$-Score for $\bar x$}{$z=\dfrac{\bar x-\mu}{\sigma/\sqrt{n}}$.}
+
+\flashcard{ch8color}{Sample Proportion ($\hat p$)}{$\hat p=\dfrac{x}{n}$, where $x$ is the number of successes out of $n$ trials.}
+
+\flashcard{ch8color}{Mean of $\hat p$ Distribution}{$\mu_{\hat p}=p$.}
+
+\flashcard{ch8color}{Standard Error of $\hat p$}{$\sigma_{\hat p}=\sqrt{\dfrac{p(1-p)}{n}}$.}
+
+\flashcard{ch8color}{When is $\hat p$ Approximately Normal?}{When $np(1-p)\ge 10$ (and the sample is $\le 5\%$ of the population).}
+
+\flashcard{ch8color}{$z$-Score for $\hat p$}{$z=\dfrac{\hat p-p}{\sqrt{p(1-p)/n}}$.}
+
+\flashcard{ch8color}{Continuity Correction}{When approximating a \textbf{binomial} with a normal distribution, add/subtract $0.5$ to the value of $x$ to account for the switch from discrete to continuous.}
+
+\end{multicols}
+
+\clearpage
+
+%========================================================
+\chapterdivider{ch9color}{Chapter 9 --- Estimating the Value of a Parameter}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch9color}{Point Estimate}{A \textbf{single} value used to estimate a population parameter (e.g., $\bar x$ for $\mu$, $\hat p$ for $p$, $s^2$ for $\sigma^2$).}
+
+\flashcard{ch9color}{Confidence Interval (CI)}{A range of values, computed from sample data, likely to contain the population parameter: $\text{point estimate} \pm \text{margin of error}$.}
+
+\flashcard{ch9color}{Level of Confidence}{The probability $(1-\alpha)$ that the interval-construction method captures the true parameter (e.g., 95\%, 99\%).}
+
+\flashcard{ch9color}{Margin of Error (E)}{Half the width of a confidence interval: $E=(\text{critical value})\cdot(\text{standard error})$.}
+
+\flashcard{ch9color}{Critical Value $z_{\alpha/2}$}{The $z$-score that has area $\alpha/2$ in the \textbf{right tail} of the standard normal curve. Common values: $z_{0.05}=1.645$, $z_{0.025}=1.96$, $z_{0.005}=2.575$.}
+
+\flashcard{ch9color}{$z$-Interval for $\mu$ ($\sigma$ known)}{$\bar x \pm z_{\alpha/2}\cdot\dfrac{\sigma}{\sqrt{n}}$. Requires: known $\sigma$, and either normal population or $n\ge 30$.}
+
+\flashcard{ch9color}{Student's $t$-Distribution}{Bell-shaped, symmetric, but with heavier tails than the normal. Used when $\sigma$ is \textbf{unknown}. Depends on degrees of freedom $\text{df}=n-1$.}
+
+\flashcard{ch9color}{$t$-Interval for $\mu$ ($\sigma$ unknown)}{$\bar x \pm t_{\alpha/2}\cdot\dfrac{s}{\sqrt{n}}$ with $\text{df}=n-1$.}
+
+\flashcard{ch9color}{CI for Population Proportion $p$}{$\hat p \pm z_{\alpha/2}\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$. Requires $n\hat p(1-\hat p)\ge 10$ and $n\le 5\%$ of the population.}
+
+\flashcard{ch9color}{Sample Size for $\mu$}{$n=\left(\dfrac{z_{\alpha/2}\cdot\sigma}{E}\right)^{2}$. Always \textbf{round UP} to the next whole number.}
+
+\flashcard{ch9color}{Sample Size for $p$ (known $\hat p$)}{$n=\hat p(1-\hat p)\left(\dfrac{z_{\alpha/2}}{E}\right)^{2}$. Round UP.}
+
+\flashcard{ch9color}{Sample Size for $p$ (no prior estimate)}{Use the ``worst case'' $\hat p=0.5$: $n=0.25\left(\dfrac{z_{\alpha/2}}{E}\right)^{2}$. Round UP.}
+
+\flashcard{ch9color}{Chi-Square ($\chi^2$) Distribution}{Used for confidence intervals for variance $\sigma^2$. Right-skewed, always \textbf{positive}. Depends on $\text{df}=n-1$.}
+
+\flashcard{ch9color}{CI for Variance ($\sigma^2$)}{$\left(\dfrac{(n-1)s^{2}}{\chi^{2}_{\alpha/2}},\ \dfrac{(n-1)s^{2}}{\chi^{2}_{1-\alpha/2}}\right)$. Take square roots for CI for $\sigma$.}
+
+\flashcard{ch9color}{Interpreting a CI}{``We are $C\%$ confident that the true parameter lies in the interval $(a,b).$'' Do \textbf{not} say ``the parameter has probability $C\%$ of being in $(a,b)$.''}
+
+\end{multicols}
+
+\end{document}
+}

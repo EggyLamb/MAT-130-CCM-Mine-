@@ -1,0 +1,228 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.5in]{geometry}
+\usepackage{tcolorbox}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{multicol}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+\tcbuselibrary{skins,breakable}
+
+% Color palette
+\definecolor{ch1color}{RGB}{31,89,157}   % blue
+\definecolor{ch2color}{RGB}{31,132,88}   % green
+\definecolor{ch3color}{RGB}{157,52,52}   % red
+\definecolor{cardback}{RGB}{248,248,250}
+
+% Header / footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{MAT-130 CCM --- Statistics}}
+\fancyhead[R]{\small\textit{Ch. 1--3 Flashcards}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Flashcard environment: usage \flashcard{color}{term}{definition}
+\newcommand{\flashcard}[3]{%
+\begin{tcolorbox}[
+  enhanced,
+  colback=cardback,
+  colframe=#1,
+  boxrule=1.2pt,
+  arc=4pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt,
+  fonttitle=\bfseries\large,
+  title=#2,
+  coltitle=white,
+  colbacktitle=#1,
+  breakable
+]
+#3
+\end{tcolorbox}
+}
+
+% Chapter divider
+\newcommand{\chapterdivider}[2]{%
+\begin{center}
+\begin{tcolorbox}[
+  enhanced,
+  colback=#1,
+  colframe=#1,
+  arc=6pt,
+  width=0.9\linewidth,
+  halign=center,
+  boxrule=0pt,
+  top=10pt,bottom=10pt
+]
+{\Large\bfseries\color{white} #2}
+\end{tcolorbox}
+\end{center}
+\vspace{0.4em}
+}
+
+\begin{document}
+
+\begin{center}
+{\Huge\bfseries Statistics Flashcards}\\[4pt]
+{\large Sullivan --- \textit{Statistics: Informed Decisions Using Data}}\\[2pt]
+{\normalsize Chapters 1--3 Guided Notes}
+\end{center}
+\vspace{0.5em}
+
+\begin{tcolorbox}[colback=cardback,colframe=black!40,arc=3pt]
+\textbf{How to use:} Cover the definition below each colored term and try to recall it. Cards are grouped by chapter and topic. Color legend: \textcolor{ch1color}{\textbf{Ch.\,1}}, \textcolor{ch2color}{\textbf{Ch.\,2}}, \textcolor{ch3color}{\textbf{Ch.\,3}}.
+\end{tcolorbox}
+
+%========================================================
+\chapterdivider{ch1color}{Chapter 1 --- Data Collection}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch1color}{Statistics}{The science of \textbf{collecting, organizing, analyzing, and interpreting} data to make informed decisions.}
+
+\flashcard{ch1color}{Data}{The information you gather from counting, measuring, or collecting as responses.}
+
+\flashcard{ch1color}{Population}{The set containing \textbf{all} data (every, each). Denoted with $N$ (size) and $\mu$ (mean).}
+
+\flashcard{ch1color}{Sample}{Only \textbf{part} of a population; a subset. Denoted with $n$ (size) and $\bar{x}$ (mean).}
+
+\flashcard{ch1color}{Parameter}{A number that describes a \textbf{population} (e.g., population mean $\mu$).}
+
+\flashcard{ch1color}{Statistic}{A number that describes a \textbf{sample} (e.g., sample mean $\bar{x}$).}
+
+\flashcard{ch1color}{Qualitative (Categorical) Data}{Data that are \textbf{qualities}---names or labels (e.g., eye color, favorite genre).}
+
+\flashcard{ch1color}{Quantitative Data}{Data that are \textbf{quantities}---numerical values (e.g., height, test scores).}
+
+\flashcard{ch1color}{Discrete Data}{Quantitative data whose values \textbf{cannot} be broken down further; countable (e.g., \# of students).}
+
+\flashcard{ch1color}{Continuous Data}{Quantitative data whose values \textbf{can} be broken down further; measurable (e.g., time, temperature).}
+
+\flashcard{ch1color}{Levels of Measurement}{Classification of data by what \textbf{calculations} make sense: Nominal, Ordinal, Interval, Ratio.}
+
+\flashcard{ch1color}{Nominal}{Categories, names, or labels. \textbf{No order}, no calculations. Always qualitative. Example: hair color.}
+
+\flashcard{ch1color}{Ordinal}{Data can be arranged in \textbf{order}, but differences aren't meaningful. Either type. Example: letter grades, jersey \#s.}
+
+\flashcard{ch1color}{Interval}{\textbf{Differences} are meaningful, but there is \textbf{no true zero} and ratios are meaningless. Quantitative. Example: temperature (\textdegree F).}
+
+\flashcard{ch1color}{Ratio}{There IS a true zero point; both \textbf{differences and ratios} are meaningful. Quantitative. Example: heights, distances.}
+
+\flashcard{ch1color}{Experiment}{Apply a treatment and measure its effects. You \textbf{CAN} assume causation.}
+
+\flashcard{ch1color}{Observational Study}{Do \textbf{not} change anything; just measure characteristics. You \textbf{CANNOT} assume causation.}
+
+\flashcard{ch1color}{Sampling}{The process of selecting a smaller group (sample) of subjects from a larger group (population).}
+
+\flashcard{ch1color}{Representative Sample}{A sample whose characteristics appear in the \textbf{same proportions} as in the population.}
+
+\flashcard{ch1color}{Simple Random Sample (SRS)}{Every subject is \textbf{equally likely} to be chosen, and every possible group is equally likely.}
+
+\flashcard{ch1color}{Systematic Sampling}{Select every $k$th subject (e.g., every 12th cookie off the line).}
+
+\flashcard{ch1color}{Cluster Sampling}{First \textbf{divide} the population into groups (clusters), then \textbf{randomly select} one or more entire clusters.}
+
+\flashcard{ch1color}{Stratified Sampling}{Divide the population into groups (strata) with \textbf{similar characteristics}, then randomly select subjects from within each stratum.}
+
+\end{multicols}
+
+\clearpage
+
+%========================================================
+\chapterdivider{ch2color}{Chapter 2 --- Organizing and Summarizing Data}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch2color}{Frequency ($f$)}{The number of observations that fall in a given class.}
+
+\flashcard{ch2color}{Frequency Distribution}{A table showing the frequency versus chosen \textbf{ranges} (classes) of numbers or labels.}
+
+\flashcard{ch2color}{Relative Frequency}{The frequency of a class shown as a \textbf{proportion} of the total number of measurements: $f/n$.}
+
+\flashcard{ch2color}{Lower Class Limit}{The smallest value in each class.}
+
+\flashcard{ch2color}{Upper Class Limit}{The largest value in each class.}
+
+\flashcard{ch2color}{Class Midpoint}{The average of the lower and upper class limits: $\dfrac{\text{lower}+\text{upper}}{2}$.}
+
+\flashcard{ch2color}{Class Width}{The difference between two \textbf{consecutive} lower (or upper) class limits---NOT upper$-$lower of the same class.}
+
+\flashcard{ch2color}{Histogram}{Vertical \textbf{bars} used to graph frequencies across classes of \textbf{quantitative} data. Classes on the horizontal axis; frequencies on the vertical axis; bars are adjacent.}
+
+\flashcard{ch2color}{Normal Distribution Shape}{\textbf{Bell-shaped} and symmetric (e.g., test scores).}
+
+\flashcard{ch2color}{Skewed Right}{Data \textbf{peaks left} and trails to the right. Example: annual incomes.}
+
+\flashcard{ch2color}{Skewed Left}{Data \textbf{peaks right} and trails to the left. Example: life expectancy.}
+
+\flashcard{ch2color}{Uniform Distribution}{All classes have \textbf{equal} frequency (e.g., dice roll).}
+
+\flashcard{ch2color}{Bar Graph}{Bars showing categorical (qualitative) data. Bar height/length represents the \textbf{frequency} in each category.}
+
+\flashcard{ch2color}{Pareto Chart}{A bar graph with bars arranged in \textbf{decreasing (descending)} order of frequency.}
+
+\flashcard{ch2color}{Pie Chart}{Displays the \textbf{percent} of responses in each category. Larger percentages $=$ larger wedges.}
+
+\flashcard{ch2color}{Frequency Polygon}{Same data as a histogram, but uses \textbf{dots} connected by segments instead of bars. Class midpoints on the $x$-axis.}
+
+\flashcard{ch2color}{Dotplot}{Shows \textbf{quantitative} data with dots stacked above a number line to represent each data point.}
+
+\flashcard{ch2color}{Stemplot (Stem-and-Leaf)}{Displays quantitative data by showing BOTH the \textbf{class} (stem) and the \textbf{specific values} (leaves). Acts like a sideways histogram that preserves data.}
+
+\flashcard{ch2color}{Time-Series Graph}{Coordinate pairs where $x$ is time and $y$ is the measured value, connected by segments to display \textbf{trends} over time.}
+
+\end{multicols}
+
+\clearpage
+
+%========================================================
+\chapterdivider{ch3color}{Chapter 3 --- Numerically Summarizing Data}
+%========================================================
+
+\begin{multicols}{2}
+
+\flashcard{ch3color}{Measure of Center}{A single value that summarizes the center of a data set. Includes \textbf{mean, median, and mode}.}
+
+\flashcard{ch3color}{Mean (average)}{$\bar{x}=\dfrac{\sum x}{n}$ (sample) or $\mu=\dfrac{\sum x}{N}$ (population). Uses \textbf{every} value; \textbf{not resistant} to outliers.}
+
+\flashcard{ch3color}{Median}{The \textbf{middle} value of a sorted data set. If $n$ is even, average the two middle values. \textbf{Resistant} to outliers.}
+
+\flashcard{ch3color}{Mean vs. Median (Best Use)}{\textbf{Mean:} best when data are symmetric \textbf{without} outliers. \textbf{Median:} best when data are skewed or contain outliers.}
+
+\flashcard{ch3color}{Mode}{The \textbf{most frequent} response(s). Works for both \textbf{quantitative and qualitative} data.}
+
+\flashcard{ch3color}{Unimodal / Bimodal / Multimodal}{Data with \textbf{1 / 2 / 3+} modes, respectively.}
+
+\flashcard{ch3color}{Measure of Variation}{Describes how \textbf{spread out} the data are. Examples: range, standard deviation, variance, IQR.}
+
+\flashcard{ch3color}{Standard Deviation}{Sample: $s=\sqrt{\dfrac{\sum(x-\bar{x})^2}{n-1}}$. A measure of variation; $s\ge 0$; larger $s$ $=$ more spread out.}
+
+\flashcard{ch3color}{Population Standard Deviation}{$\sigma=\sqrt{\dfrac{\sum(x-\mu)^2}{N}}$. Uses $N$, not $n-1$. Unless stated, use the sample formula.}
+
+\flashcard{ch3color}{Variance}{The square of the standard deviation: $s^2$ (sample) or $\sigma^2$ (population).}
+
+\flashcard{ch3color}{Range}{$\text{Range}=\text{Max}-\text{Min}$. A quick measure of variation.}
+
+\flashcard{ch3color}{Empirical Rule (68--95--99.7)}{For a \textbf{bell-shaped} distribution: about \textbf{68\%} within $1s$, \textbf{95\%} within $2s$, and \textbf{99.7\%} within $3s$ of the mean.}
+
+\flashcard{ch3color}{Range Rule of Thumb}{Values that are \textbf{2 or more standard deviations} from the mean are considered \textbf{significant} (unusual). Also: $s \approx \dfrac{\text{Range}}{4}$.}
+
+\flashcard{ch3color}{Percentile ($P_k$)}{The percent of responses in a data set \textbf{at or below} a given value.}
+
+\flashcard{ch3color}{First Quartile ($Q_1$)}{The \textbf{25th} percentile.}
+
+\flashcard{ch3color}{Second Quartile ($Q_2$)}{The \textbf{50th} percentile---also known as the \textbf{median}.}
+
+\flashcard{ch3color}{Third Quartile ($Q_3$)}{The \textbf{75th} percentile.}
+
+\flashcard{ch3color}{Interquartile Range (IQR)}{$\text{IQR}=Q_3-Q_1$. A measure of variation that is \textbf{resistant} to outliers.}
+
+\flashcard{ch3color}{Five-Number Summary}{$\{\text{Min},\ Q_1,\ \text{Median},\ Q_3,\ \text{Max}\}$.}
+
+\flashcard{ch3color}{Boxplot (Box-and-Whisker)}{A graphical display of the \textbf{Five-Number Summary}: a box from $Q_1$ to $Q_3$ with a line at the median, and whiskers extending to min and max.}
+
+\end{multicols}
+
+\end{document}
