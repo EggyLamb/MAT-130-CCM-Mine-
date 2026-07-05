@@ -10,7 +10,7 @@ mean(Keno) # Finds the mean of the dataset
 
 sd(Keno) # Finds the standard deviation of the dataset
 
-fivenum(Keno) # Five number summary of the dataset (Low, Q1, Q2, Q2, High)
+fivenum(Keno) # Five number summary of the dataset (Low, Q1, Q2(Median), Q2, High)
 
 boxplot(Keno,horizontal=TRUE, main = "Noah's Random Numbers") # Graphs a horizontal boxplot based on the dataset
 
