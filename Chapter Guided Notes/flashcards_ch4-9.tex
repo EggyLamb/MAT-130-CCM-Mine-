@@ -85,7 +85,7 @@
 
 \begin{multicols}{2}
 
-\flashcard{ch4color}{Scatterplot}{Graph of \textbf{paired numerical data} with one independent variable ($x$) and one dependent variable ($y$).}
+\flashcard{ch4color}{Scatter Diagram (Scatterplot)}{Graph of \textbf{paired quantitative data} measured on the same individual. The \textbf{explanatory} variable goes on the $x$-axis; the \textbf{response} variable on the $y$-axis.}
 
 \flashcard{ch4color}{Correlated Variables}{Two variables are correlated if their data points form a \textbf{pattern}. A \textbf{linear correlation} means the trend is a straight line.}
 
@@ -107,6 +107,14 @@
 
 \flashcard{ch4color}{Common Trap}{The \textbf{slope} of the best-fit line does NOT determine the \textbf{value} of $r$. Steepness $\ne$ strength.}
 
+\flashcard{ch4color}{Least-Squares Regression Line}{$\hat y = b_1 x + b_0$, the line that \textbf{minimizes the sum of the squared residuals}. Slope $b_1 = r\cdot\dfrac{s_y}{s_x}$; intercept $b_0=\bar y - b_1\bar x$.}
+
+\flashcard{ch4color}{Residual}{$\text{Residual}=\text{observed }y-\text{predicted }y = y-\hat y$. Positive when the point is \textbf{above} the line.}
+
+\flashcard{ch4color}{Coefficient of Determination ($R^2$)}{The \textbf{proportion of total variation} in the response variable explained by the least-squares regression line. $0\le R^2\le 1$; for one explanatory variable, $R^2=r^2$.}
+
+\flashcard{ch4color}{Simpson's Paradox}{A situation in which an association between two variables \textbf{inverts or disappears} when a \textbf{third variable} is introduced into the analysis.}
+
 \end{multicols}
 
 \clearpage
@@ -117,17 +125,23 @@
 
 \begin{multicols}{2}
 
-\flashcard{ch5color}{Probability, $P(\text{event})$}{A number between 0 and 1 that measures how \textbf{likely} an event is to happen.}
+\flashcard{ch5color}{Probability, $P(\text{event})$}{A number between 0 and 1 that measures how \textbf{likely} an event is to happen. $P=0$: impossible; $P=1$: certain.}
 
-\flashcard{ch5color}{Sample Space ($S$)}{The set of all \textbf{possible outcomes} of an experiment (e.g., flipping a coin: $S=\{H,T\}$).}
+\flashcard{ch5color}{Law of Large Numbers}{As the number of repetitions of a probability experiment \textbf{increases}, the observed proportion of an outcome gets \textbf{closer to its probability}.}
 
-\flashcard{ch5color}{Theoretical Probability}{Based on what \textbf{could} happen; calculated \textbf{before} events occur: $\dfrac{\text{favorable outcomes}}{\text{total outcomes}}$.}
+\flashcard{ch5color}{Sample Space ($S$)}{The set of all \textbf{possible outcomes} of an experiment (e.g., flipping a coin: $S=\{H,T\}$). An \textbf{event} is any collection of outcomes.}
 
-\flashcard{ch5color}{Empirical (Experimental) Probability}{Based on what \textbf{did} happen; calculated \textbf{after} events occur: $\dfrac{\text{observed successes}}{\text{trials}}$.}
+\flashcard{ch5color}{Classical (Theoretical) Probability}{Requires \textbf{equally likely} outcomes; computed \textbf{before} events occur: $P(E)=\dfrac{N(E)}{N(S)}=\dfrac{\text{favorable outcomes}}{\text{total outcomes}}$.}
 
-\flashcard{ch5color}{Complement of $A$ (denoted $A'$, $A^c$, or $\bar A$)}{All outcomes where event $A$ does \textbf{not} occur. $P(A)+P(A')=1$, so $P(A')=1-P(A)$.}
+\flashcard{ch5color}{Empirical (Experimental) Probability}{Based on what \textbf{did} happen; calculated \textbf{after} events occur: $\dfrac{\text{observed successes}}{\text{trials}}$. Approaches the classical probability as trials increase.}
 
-\flashcard{ch5color}{Mutually Exclusive Events}{Events that \textbf{cannot} happen at the same time. $P(A\cap B)=0$.}
+\flashcard{ch5color}{Unusual Event}{An event with a \textbf{low probability} of occurring---typically less than \textbf{0.05} (5\%), though the cutoff depends on context.}
+
+\flashcard{ch5color}{Complement of $A$ (denoted $A^C$, $A'$, or $\bar A$)}{All outcomes in the sample space where event $A$ does \textbf{not} occur. $P(A)+P(A^C)=1$, so $P(A^C)=1-P(A)$.}
+
+\flashcard{ch5color}{``At Least One'' Rule}{$P(\text{at least one})=1-P(\text{none})$. Use the complement to avoid adding many cases.}
+
+\flashcard{ch5color}{Mutually Exclusive (Disjoint) Events}{Events with \textbf{no outcomes in common}---they cannot happen at the same time. $P(A\cap B)=0$.}
 
 \flashcard{ch5color}{Addition Rule (General)}{$P(A\cup B)=P(A)+P(B)-P(A\cap B)$. Works for any two events.}
 
@@ -145,7 +159,7 @@
 
 \flashcard{ch5color}{Contingency Table}{A table showing frequencies across \textbf{two} categorical variables; used to compute joint, marginal, and conditional probabilities.}
 
-\flashcard{ch5color}{Bayes' Theorem}{$P(B\mid A)=\dfrac{P(A\mid B)\,P(B)}{P(A\mid B)\,P(B)+P(A\mid B')\,P(B')}$. Used when $P(A\cap B)$ or $P(A)$ isn't given directly.}
+\flashcard{ch5color}{Bayes' Rule (online Section 5.8)}{$P(B\mid A)=\dfrac{P(A\mid B)\,P(B)}{P(A\mid B)\,P(B)+P(A\mid B^C)\,P(B^C)}$. Used when $P(A\cap B)$ or $P(A)$ isn't given directly.}
 
 \flashcard{ch5color}{Fundamental Counting Principle}{If one event has $m$ outcomes and another has $n$ outcomes, together they have $m\cdot n$ outcomes. Extends to any number of events.}
 
@@ -173,7 +187,7 @@
 
 \begin{multicols}{2}
 
-\flashcard{ch6color}{Random Variable ($X$)}{A single number determined by \textbf{chance} for each outcome of an experiment.}
+\flashcard{ch6color}{Random Variable ($X$)}{A \textbf{numerical measure} of the outcome of a probability experiment; its value is determined by \textbf{chance}. Denoted with capital letters ($X$).}
 
 \flashcard{ch6color}{Discrete Random Variable (DRV)}{Values \textbf{cannot} be broken down further; countable (e.g., dice roll, \# of successes).}
 
@@ -200,6 +214,8 @@
 \flashcard{ch6color}{``At least / between'' Keywords}{\textbf{Add} probabilities of the individual $x$-values (e.g., $P(X\ge 3)=P(3)+P(4)+\cdots$). Or subtract the complement.}
 
 \flashcard{ch6color}{Complement Rule for Binomials}{$P(X\ge k)=1-P(X\le k-1)$. Often faster than summing many terms.}
+
+\flashcard{ch6color}{Poisson Process}{Counts successes in a \textbf{fixed interval} of time or space: (1) $P(\text{2+ successes in a tiny subinterval})=0$; (2) probability is the \textbf{same} for equal-length intervals; (3) counts in non-overlapping intervals are \textbf{independent}. $P(x)=\dfrac{(\lambda t)^x}{x!}e^{-\lambda t}$, where $\lambda$ is the average number of successes per unit and $t$ is the interval length; $\mu_X=\sigma_X^2=\lambda t$.}
 
 \end{multicols}
 
@@ -237,6 +253,10 @@
 
 \flashcard{ch7color}{Empirical Rule (68--95--99.7)}{For a normal distribution, about 68\% of data lie within $1\sigma$, 95\% within $2\sigma$, and 99.7\% within $3\sigma$ of the mean.}
 
+\flashcard{ch7color}{Normal Approximation to the Binomial}{If $np(1-p)\ge 10$, the binomial random variable $X$ is approximately normal with $\mu=np$ and $\sigma=\sqrt{np(1-p)}$.}
+
+\flashcard{ch7color}{Correction for Continuity}{When approximating a \textbf{discrete} binomial variable with the \textbf{continuous} normal model, add/subtract $0.5$ to/from $x$ (e.g., $P(X=18)\approx P(17.5\le X\le 18.5)$).}
+
 \end{multicols}
 
 \clearpage
@@ -269,8 +289,6 @@
 
 \flashcard{ch8color}{$z$-Score for $\hat p$}{$z=\dfrac{\hat p-p}{\sqrt{p(1-p)/n}}$.}
 
-\flashcard{ch8color}{Continuity Correction}{When approximating a \textbf{binomial} with a normal distribution, add/subtract $0.5$ to the value of $x$ to account for the switch from discrete to continuous.}
-
 \end{multicols}
 
 \clearpage
@@ -285,33 +303,32 @@
 
 \flashcard{ch9color}{Confidence Interval (CI)}{A range of values, computed from sample data, likely to contain the population parameter: $\text{point estimate} \pm \text{margin of error}$.}
 
-\flashcard{ch9color}{Level of Confidence}{The probability $(1-\alpha)$ that the interval-construction method captures the true parameter (e.g., 95\%, 99\%).}
+\flashcard{ch9color}{Level of Confidence}{Denoted $(1-\alpha)\cdot 100\%$: the \textbf{expected proportion of intervals} that will contain the parameter if a large number of different samples is obtained (e.g., 95\%, 99\%).}
 
 \flashcard{ch9color}{Margin of Error (E)}{Half the width of a confidence interval: $E=(\text{critical value})\cdot(\text{standard error})$.}
 
 \flashcard{ch9color}{Critical Value $z_{\alpha/2}$}{The $z$-score that has area $\alpha/2$ in the \textbf{right tail} of the standard normal curve. Common values: $z_{0.05}=1.645$, $z_{0.025}=1.96$, $z_{0.005}=2.575$.}
 
-\flashcard{ch9color}{$z$-Interval for $\mu$ ($\sigma$ known)}{$\bar x \pm z_{\alpha/2}\cdot\dfrac{\sigma}{\sqrt{n}}$. Requires: known $\sigma$, and either normal population or $n\ge 30$.}
+\flashcard{ch9color}{CI for Population Proportion $p$ (Section 9.1)}{$\hat p \pm z_{\alpha/2}\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$. Requires $n\hat p(1-\hat p)\ge 10$ and $n\le 0.05N$ ($\le 5\%$ of the population).}
 
-\flashcard{ch9color}{Student's $t$-Distribution}{Bell-shaped, symmetric, but with heavier tails than the normal. Used when $\sigma$ is \textbf{unknown}. Depends on degrees of freedom $\text{df}=n-1$.}
+\flashcard{ch9color}{Student's $t$-Distribution}{Bell-shaped, symmetric about 0, but with \textbf{heavier tails} than the normal (since $s$ estimates $\sigma$). Shape depends on degrees of freedom $\text{df}=n-1$; approaches the standard normal as $n$ increases.}
 
-\flashcard{ch9color}{$t$-Interval for $\mu$ ($\sigma$ unknown)}{$\bar x \pm t_{\alpha/2}\cdot\dfrac{s}{\sqrt{n}}$ with $\text{df}=n-1$.}
+\flashcard{ch9color}{$t$-Interval for $\mu$ (Section 9.2)}{$\bar x \pm t_{\alpha/2}\cdot\dfrac{s}{\sqrt{n}}$ with $\text{df}=n-1$. Requires: SRS or randomized experiment, $n\le 0.05N$, and normal population (no outliers) or large $n$ ($\gtrsim 30$).}
 
-\flashcard{ch9color}{CI for Population Proportion $p$}{$\hat p \pm z_{\alpha/2}\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$. Requires $n\hat p(1-\hat p)\ge 10$ and $n\le 5\%$ of the population.}
-
-\flashcard{ch9color}{Sample Size for $\mu$}{$n=\left(\dfrac{z_{\alpha/2}\cdot\sigma}{E}\right)^{2}$. Always \textbf{round UP} to the next whole number.}
+\flashcard{ch9color}{Sample Size for $\mu$}{$n=\left(\dfrac{z_{\alpha/2}\cdot s}{E}\right)^{2}$, where $s$ is from a prior study or pilot sample. Always \textbf{round UP} to the next whole number.}
 
 \flashcard{ch9color}{Sample Size for $p$ (known $\hat p$)}{$n=\hat p(1-\hat p)\left(\dfrac{z_{\alpha/2}}{E}\right)^{2}$. Round UP.}
 
 \flashcard{ch9color}{Sample Size for $p$ (no prior estimate)}{Use the ``worst case'' $\hat p=0.5$: $n=0.25\left(\dfrac{z_{\alpha/2}}{E}\right)^{2}$. Round UP.}
 
-\flashcard{ch9color}{Chi-Square ($\chi^2$) Distribution}{Used for confidence intervals for variance $\sigma^2$. Right-skewed, always \textbf{positive}. Depends on $\text{df}=n-1$.}
+\flashcard{ch9color}{Chi-Square ($\chi^2$) Distribution}{Used for confidence intervals for $\sigma^2$ and $\sigma$ (Section 9.3). \textbf{Not symmetric} (skewed right); values are \textbf{nonnegative}; shape depends on $\text{df}=n-1$.}
 
-\flashcard{ch9color}{CI for Variance ($\sigma^2$)}{$\left(\dfrac{(n-1)s^{2}}{\chi^{2}_{\alpha/2}},\ \dfrac{(n-1)s^{2}}{\chi^{2}_{1-\alpha/2}}\right)$. Take square roots for CI for $\sigma$.}
+\flashcard{ch9color}{CI for Variance ($\sigma^2$)}{$\left(\dfrac{(n-1)s^{2}}{\chi^{2}_{\alpha/2}},\ \dfrac{(n-1)s^{2}}{\chi^{2}_{1-\alpha/2}}\right)$ with $\text{df}=n-1$. Requires a \textbf{normally distributed} population. Take square roots for a CI for $\sigma$.}
+
+\flashcard{ch9color}{Bootstrapping (Section 9.5)}{Treat the sample as a population and \textbf{resample with replacement} $n$ observations many times (e.g., 1000). The middle $(1-\alpha)\cdot100\%$ of the resampled statistics gives a confidence interval.}
 
 \flashcard{ch9color}{Interpreting a CI}{``We are $C\%$ confident that the true parameter lies in the interval $(a,b).$'' Do \textbf{not} say ``the parameter has probability $C\%$ of being in $(a,b)$.''}
 
 \end{multicols}
 
 \end{document}
-}

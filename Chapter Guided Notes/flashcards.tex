@@ -32,7 +32,7 @@
   arc=4pt,
   left=8pt,right=8pt,top=6pt,bottom=6pt,
   fonttitle=\bfseries\large,
-  title=#2,
+  title={#2},
   coltitle=white,
   colbacktitle=#1,
   breakable
@@ -79,51 +79,73 @@
 
 \begin{multicols}{2}
 
-\flashcard{ch1color}{Statistics}{The science of \textbf{collecting, organizing, analyzing, and interpreting} data to make informed decisions.}
+\flashcard{ch1color}{Statistics}{The science of \textbf{collecting, organizing, summarizing, and analyzing} information to draw conclusions or answer questions. Statistics also provides a \textbf{measure of confidence} in any conclusions.}
 
-\flashcard{ch1color}{Data}{The information you gather from counting, measuring, or collecting as responses.}
+\flashcard{ch1color}{Data}{The information (values of a variable) gathered from counting, measuring, or collecting responses. Data \textbf{vary} from individual to individual.}
 
-\flashcard{ch1color}{Population}{The set containing \textbf{all} data (every, each). Denoted with $N$ (size) and $\mu$ (mean).}
+\flashcard{ch1color}{Population}{The \textbf{entire} group to be studied (every, each). An \textbf{individual} is a person or object that is a member of the population. Size $N$; mean $\mu$.}
 
-\flashcard{ch1color}{Sample}{Only \textbf{part} of a population; a subset. Denoted with $n$ (size) and $\bar{x}$ (mean).}
+\flashcard{ch1color}{Sample}{A \textbf{subset} of the population that is being studied. Size $n$; mean $\bar{x}$.}
 
-\flashcard{ch1color}{Parameter}{A number that describes a \textbf{population} (e.g., population mean $\mu$).}
+\flashcard{ch1color}{Parameter}{A \textbf{numerical summary of a population} (e.g., population mean $\mu$).}
 
-\flashcard{ch1color}{Statistic}{A number that describes a \textbf{sample} (e.g., sample mean $\bar{x}$).}
+\flashcard{ch1color}{Statistic}{A \textbf{numerical summary of a sample} (e.g., sample mean $\bar{x}$).}
+
+\flashcard{ch1color}{Descriptive Statistics}{Consist of \textbf{organizing and summarizing} data: numerical summaries, tables, and graphs.}
+
+\flashcard{ch1color}{Inferential Statistics}{Methods that take a result from a \textbf{sample}, \textbf{extend it to the population}, and measure the \textbf{reliability} of the result (e.g., with a level of confidence).}
 
 \flashcard{ch1color}{Qualitative (Categorical) Data}{Data that are \textbf{qualities}---names or labels (e.g., eye color, favorite genre).}
 
 \flashcard{ch1color}{Quantitative Data}{Data that are \textbf{quantities}---numerical values (e.g., height, test scores).}
 
-\flashcard{ch1color}{Discrete Data}{Quantitative data whose values \textbf{cannot} be broken down further; countable (e.g., \# of students).}
+\flashcard{ch1color}{Discrete Data}{Quantitative data with a \textbf{finite or countable} number of possible values (0, 1, 2, \ldots); result from \textbf{counting} (e.g., \# of students).}
 
-\flashcard{ch1color}{Continuous Data}{Quantitative data whose values \textbf{can} be broken down further; measurable (e.g., time, temperature).}
+\flashcard{ch1color}{Continuous Data}{Quantitative data with \textbf{infinitely many} possible values that are \textbf{not countable}; result from \textbf{measuring} (e.g., time, temperature).}
 
 \flashcard{ch1color}{Levels of Measurement}{Classification of data by what \textbf{calculations} make sense: Nominal, Ordinal, Interval, Ratio.}
 
 \flashcard{ch1color}{Nominal}{Categories, names, or labels. \textbf{No order}, no calculations. Always qualitative. Example: hair color.}
 
-\flashcard{ch1color}{Ordinal}{Data can be arranged in \textbf{order}, but differences aren't meaningful. Either type. Example: letter grades, jersey \#s.}
+\flashcard{ch1color}{Ordinal}{Data can be arranged in a \textbf{ranked or specific order}, but differences aren't meaningful. Example: letter grades. (Note: jersey numbers are \textbf{nominal}---they only label players.)}
 
-\flashcard{ch1color}{Interval}{\textbf{Differences} are meaningful, but there is \textbf{no true zero} and ratios are meaningless. Quantitative. Example: temperature (\textdegree F).}
+\flashcard{ch1color}{Interval}{\textbf{Differences} are meaningful, but a value of \textbf{zero does not mean the absence} of the quantity, so ratios are meaningless. Quantitative. Example: temperature (\textdegree F).}
 
 \flashcard{ch1color}{Ratio}{There IS a true zero point; both \textbf{differences and ratios} are meaningful. Quantitative. Example: heights, distances.}
 
-\flashcard{ch1color}{Experiment}{Apply a treatment and measure its effects. You \textbf{CAN} assume causation.}
+\flashcard{ch1color}{Designed Experiment}{The researcher \textbf{randomly assigns} individuals to groups, \textbf{intentionally manipulates} the explanatory variable, controls other variables, and records the response. \textbf{CAN} conclude causation.}
 
-\flashcard{ch1color}{Observational Study}{Do \textbf{not} change anything; just measure characteristics. You \textbf{CANNOT} assume causation.}
+\flashcard{ch1color}{Observational Study}{Measures the response variable \textbf{without attempting to influence} it or the explanatory variable. Claims \textbf{association}, NOT causation.}
+
+\flashcard{ch1color}{Explanatory vs.\ Response Variable}{The \textbf{explanatory} variable affects (explains) the value of the \textbf{response} variable, whose value we measure.}
+
+\flashcard{ch1color}{Lurking Variable}{An explanatory variable \textbf{not considered} in the study that affects the response variable; typically related to the explanatory variables in the study.}
+
+\flashcard{ch1color}{Confounding Variable}{An explanatory variable that \textbf{was considered} in the study, whose effect \textbf{cannot be separated} from another explanatory variable.}
 
 \flashcard{ch1color}{Sampling}{The process of selecting a smaller group (sample) of subjects from a larger group (population).}
 
 \flashcard{ch1color}{Representative Sample}{A sample whose characteristics appear in the \textbf{same proportions} as in the population.}
 
-\flashcard{ch1color}{Simple Random Sample (SRS)}{Every subject is \textbf{equally likely} to be chosen, and every possible group is equally likely.}
+\flashcard{ch1color}{Simple Random Sample (SRS)}{A sample of size $n$ chosen so that \textbf{every possible sample of size $n$} has an \textbf{equally likely} chance of occurring.}
 
-\flashcard{ch1color}{Systematic Sampling}{Select every $k$th subject (e.g., every 12th cookie off the line).}
+\flashcard{ch1color}{Systematic Sampling}{Select every $k$th subject; the \textbf{first} individual is chosen at \textbf{random} from 1 to $k$ (e.g., every 12th cookie off the line).}
 
 \flashcard{ch1color}{Cluster Sampling}{First \textbf{divide} the population into groups (clusters), then \textbf{randomly select} one or more entire clusters.}
 
-\flashcard{ch1color}{Stratified Sampling}{Divide the population into groups (strata) with \textbf{similar characteristics}, then randomly select subjects from within each stratum.}
+\flashcard{ch1color}{Stratified Sampling}{Divide the population into \textbf{nonoverlapping} groups (strata) of individuals with \textbf{similar characteristics}, then take a simple random sample from \textbf{each} stratum.}
+
+\flashcard{ch1color}{Convenience Sample}{Individuals are \textbf{easily obtained}, not chosen by randomness (includes self-selected / voluntary response samples). Results are suspect.}
+
+\flashcard{ch1color}{Census}{A list of \textbf{all} individuals in a population, along with certain characteristics of each individual.}
+
+\flashcard{ch1color}{Bias}{The sample results are \textbf{not representative} of the population. Three sources: \textbf{sampling bias}, \textbf{nonresponse bias}, and \textbf{response bias}.}
+
+\flashcard{ch1color}{Blinding}{\textbf{Single-blind:} the subject does not know which treatment they receive. \textbf{Double-blind:} neither the subject nor the researcher in contact with them knows.}
+
+\flashcard{ch1color}{Completely Randomized Design}{Each experimental unit is \textbf{randomly assigned} to a treatment.}
+
+\flashcard{ch1color}{Matched-Pairs Design}{Experimental units are \textbf{paired up} (related in some way: twins, before/after). Only \textbf{two} levels of treatment.}
 
 \end{multicols}
 
@@ -145,7 +167,7 @@
 
 \flashcard{ch2color}{Upper Class Limit}{The largest value in each class.}
 
-\flashcard{ch2color}{Class Midpoint}{The average of the lower and upper class limits: $\dfrac{\text{lower}+\text{upper}}{2}$.}
+\flashcard{ch2color}{Class Midpoint}{The sum of \textbf{consecutive lower class limits} divided by 2: $\dfrac{\text{lower limit}+\text{next lower limit}}{2}$.}
 
 \flashcard{ch2color}{Class Width}{The difference between two \textbf{consecutive} lower (or upper) class limits---NOT upper$-$lower of the same class.}
 
@@ -171,7 +193,11 @@
 
 \flashcard{ch2color}{Stemplot (Stem-and-Leaf)}{Displays quantitative data by showing BOTH the \textbf{class} (stem) and the \textbf{specific values} (leaves). Acts like a sideways histogram that preserves data.}
 
-\flashcard{ch2color}{Time-Series Graph}{Coordinate pairs where $x$ is time and $y$ is the measured value, connected by segments to display \textbf{trends} over time.}
+\flashcard{ch2color}{Time-Series Plot}{Coordinate pairs where $x$ is time and $y$ is the measured value, connected by segments to display \textbf{trends} over time.}
+
+\flashcard{ch2color}{Cumulative (Relative) Frequency Distribution}{Displays the total number (or proportion) of observations \textbf{less than or equal to} the upper class limit of each class.}
+
+\flashcard{ch2color}{Ogive (``oh-jive'')}{A graph representing the \textbf{cumulative frequency} or \textbf{cumulative relative frequency} for each class. Points are plotted with \textbf{upper class limits} on the $x$-axis and cumulative (relative) frequencies on the $y$-axis, then connected by line segments. An extra segment drops the first point down to the horizontal axis at the upper limit of the class that would precede the first (if it existed).}
 
 \end{multicols}
 
@@ -191,7 +217,9 @@
 
 \flashcard{ch3color}{Mean vs. Median (Best Use)}{\textbf{Mean:} best when data are symmetric \textbf{without} outliers. \textbf{Median:} best when data are skewed or contain outliers.}
 
-\flashcard{ch3color}{Mode}{The \textbf{most frequent} response(s). Works for both \textbf{quantitative and qualitative} data.}
+\flashcard{ch3color}{Mode}{The \textbf{most frequent} response(s). Works for both \textbf{quantitative and qualitative} data. Data can have no mode, one mode, or more than one mode.}
+
+\flashcard{ch3color}{Resistant}{A numerical summary is resistant if \textbf{extreme values (outliers) do not substantially affect} it. The \textbf{median and IQR are resistant}; the mean, standard deviation, and range are not.}
 
 \flashcard{ch3color}{Unimodal / Bimodal / Multimodal}{Data with \textbf{1 / 2 / 3+} modes, respectively.}
 
@@ -207,7 +235,9 @@
 
 \flashcard{ch3color}{Empirical Rule (68--95--99.7)}{For a \textbf{bell-shaped} distribution: about \textbf{68\%} within $1s$, \textbf{95\%} within $2s$, and \textbf{99.7\%} within $3s$ of the mean.}
 
-\flashcard{ch3color}{Range Rule of Thumb}{Values that are \textbf{2 or more standard deviations} from the mean are considered \textbf{significant} (unusual). Also: $s \approx \dfrac{\text{Range}}{4}$.}
+\flashcard{ch3color}{Chebyshev's Inequality}{For \textbf{ANY} distribution (any shape), at least $\left(1-\dfrac{1}{k^2}\right)\cdot 100\%$ of the data lie within $k$ standard deviations of the mean ($k>1$). E.g., at least \textbf{75\%} within $2$ SD, at least \textbf{88.9\%} within $3$ SD.}
+
+\flashcard{ch3color}{Range Rule of Thumb}{A rough estimate of the standard deviation: $s \approx \dfrac{\text{Range}}{4}$.}
 
 \flashcard{ch3color}{Percentile ($P_k$)}{The percent of responses in a data set \textbf{at or below} a given value.}
 
@@ -217,11 +247,15 @@
 
 \flashcard{ch3color}{Third Quartile ($Q_3$)}{The \textbf{75th} percentile.}
 
-\flashcard{ch3color}{Interquartile Range (IQR)}{$\text{IQR}=Q_3-Q_1$. A measure of variation that is \textbf{resistant} to outliers.}
+\flashcard{ch3color}{Interquartile Range (IQR)}{$\text{IQR}=Q_3-Q_1$. The range of the \textbf{middle 50\%} of the data; a measure of variation that is \textbf{resistant} to outliers.}
+
+\flashcard{ch3color}{Checking for Outliers (Fences)}{$\text{Lower fence}=Q_1-1.5(\text{IQR})$; $\text{Upper fence}=Q_3+1.5(\text{IQR})$. Any value \textbf{outside the fences} is an \textbf{outlier}.}
 
 \flashcard{ch3color}{Five-Number Summary}{$\{\text{Min},\ Q_1,\ \text{Median},\ Q_3,\ \text{Max}\}$.}
 
-\flashcard{ch3color}{Boxplot (Box-and-Whisker)}{A graphical display of the \textbf{Five-Number Summary}: a box from $Q_1$ to $Q_3$ with a line at the median, and whiskers extending to min and max.}
+\flashcard{ch3color}{Boxplot (Box-and-Whisker)}{A box from $Q_1$ to $Q_3$ with a line at the median. Whiskers extend to the \textbf{most extreme values still inside the fences}; outliers are marked with asterisks (*).}
+
+\flashcard{ch3color}{$z$-Score}{The distance a data value is from the mean, measured in \textbf{number of standard deviations}. Subtract the mean, then divide by the standard deviation. \textbf{Population:} $z=\dfrac{x-\mu}{\sigma}$. \textbf{Sample:} $z=\dfrac{x-\bar{x}}{s}$. Unitless; has mean $0$ and standard deviation $1$.}
 
 \end{multicols}
 
