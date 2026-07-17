@@ -7,11 +7,13 @@ data <- read.csv("MCOILWTICO.csv")
 dates  <- as.Date(data$observation_date)
 prices <- data$Barrel_Price
 
-plot(dates, prices, main="Barrel Prive Vs. Date")
+plot(dates, prices, main="Barrel Price Vs. Date")
 
 cor(dates, prices)
 
 Linear_model <- lm(prices ~ dates)
+
+Linear_model
 
 summary(Linear_model)$coef
 
