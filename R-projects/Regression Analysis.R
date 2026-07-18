@@ -9,8 +9,8 @@ prices <- data$Barrel_Price
 
 plot(dates, prices, main="Barrel Price Vs. Date")
 
-cor(dates, prices)
-
+cor(as.numeric(dates), prices)
+S
 Linear_model <- lm(prices ~ dates)
 
 Linear_model
