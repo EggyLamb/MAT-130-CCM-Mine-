@@ -8,3 +8,7 @@ Weight <- data$Weight_pounds_x
 MPG <- data$Miles_per_Gallon_y
 
 model <- lm(MPG ~ Weight)
+
+summary(model)
+
+plot(Weight,residuals(model))
