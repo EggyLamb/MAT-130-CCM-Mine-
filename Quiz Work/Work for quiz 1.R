@@ -6,6 +6,6 @@ fivenum(data)
 
 sd(data)
 
-choose(1,20)
+choose(20,1)
 
 factorial(20)/(factorial(5)*factorial(20-5))
